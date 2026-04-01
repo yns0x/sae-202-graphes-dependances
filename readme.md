@@ -1,4 +1,4 @@
-# Membres du groupe de la SAE 02 SEMESTRE 2
+# Membres du groupe de la SAE
 
 
 - Younes NECHE
