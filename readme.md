@@ -1,4 +1,4 @@
-# SAE 2.02 — Graphes de dépendances
+# SAE 2.02 - Graphes de dépendances des classes en JAVA
 
 ## Membres du groupe
 
