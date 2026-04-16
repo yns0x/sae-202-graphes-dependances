@@ -1,6 +1,6 @@
 # SAE 2.02 - Graphes de dépendances des classes en JAVA
 
-### Membres du groupe
+## Membres du groupe
 
 - Younes NECHE
 - Maël ZOU ADRIANA
