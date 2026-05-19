@@ -1,4 +1,4 @@
-# SAE 2.02 - Graphes de dépendances des classes en JAVA
+# SAE 2.02 — Graphes de dépendances
 
 ## Membres du groupe
 
@@ -21,6 +21,21 @@ Nous avons implémenté de deux structures de données pour représenter deux ty
 
 Les deux classes sont testées avec JUnit dans ListeAdjacenceTest et MatriceAdjacenceTest pour vérifier leur bon fonctionnement pour les sprints suivants.
 
-## PS pour M. Giustignano : pour ce sprint, nous avons choisi de push quand le sprint complet a été fini, voulez-vous pour la suite que je commit et push au fur et à mesure les petits changements afin de mieux suivre notre avancée ?
-
 ## Sprint 2
+
+Nous avons créé une nouvelle classe Graphe qui implémente l'interface IGraphe fournie dans le repo qui est
+basée sur une liste d'adjacence avec deux maps (relations sortantes et entrantes). Les tests sont dans GrapheTest qui hérite de AbstractIGrapheTest.
+Nous avons implémenté les deux méthodes de la classe AlgorithmesGraphe :
+- dependantsDirects : retourne les entités qui dépendent directement de la cible
+  via une relation de dépendance statique
+- dependantsElargis : retourne les dépendants directs puis remonte la chaîne
+  CONTIENT jusqu'au premier paquetage inclus
+Ces méthodes utilisent uniquement l'interface IGraphe.
+Les tests sont dans AlgorithmesGrapheTest qui hérite de AbstractAlgorithmesGrapheTest.
+
+### Ce qui marche
+- tous les tests de AbstractIGrapheTest passent
+- tous les tests de AbstractAlgorithmesGrapheTest passent
+
+### Ce qui ne marche pas
+- Rien de connu à ce jour
