@@ -14,8 +14,8 @@ import java.util.Set;
 
 /*
    Implémentation de IGraphe par liste d'adjacence
-   Chaque entité (sommet) est associée à ses relations sortantes et entrantes
-   L'unicité des entités est basée sur leur nom (voir Entite.equals) */
+   Chaque entité (sommet) est associée à ses relations sortantes et entrantes et
+   L'unicité des entités est basée sur leur nom */
 public final class Graphe implements IGraphe {
 
     private final Map<IEntite, Set<RelationSortante>> sortantes = new HashMap<>();
@@ -33,7 +33,7 @@ public final class Graphe implements IGraphe {
     }
 
     /*
-       Ajoute une relation orientée source → cible.
+       Ajoute une relation orientée.
        Crée automatiquement les entités absentes.
        Retourne false si la relation (même triplet source/cible/nature) existe déjà. */
     @Override
@@ -68,7 +68,7 @@ public final class Graphe implements IGraphe {
 
     /*
        Retourne les relations entrantes d'une entité.
-       Retourne un ensemble vide si l'entité est inconnue. */
+       Retourne un ensemble vide si l'entité est inconnue.J */
     @Override
     public Set<RelationEntrante> relationsEntrantes(IEntite cible) {
         Set<RelationEntrante> re = entrantes.get(cible);

@@ -12,7 +12,7 @@ public final class AlgorithmesGraphe {
 
     /*
        Retourne les entités qui dépendent directement de la cible
-       via une seule arête de dépendance statique (CONTIENT exclue). */
+       via une seule arête de dépendance statique */
     public static Set<IEntite> dependantsDirects(IGraphe graphe, IEntite cible) {
         Set<IEntite> resultat = new HashSet<>();
         for (RelationEntrante r : graphe.relationsEntrantes(cible)) {

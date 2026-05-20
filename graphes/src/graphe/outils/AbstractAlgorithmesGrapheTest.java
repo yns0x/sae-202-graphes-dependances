@@ -151,7 +151,7 @@ public abstract class AbstractAlgorithmesGrapheTest {
                 .collect(Collectors.toCollection(TreeSet::new));
     }
 
-     // Test 1
+    // Test 1
     @Test
     void test1_appli_depend_directement_de_chenille_donc_dependance_elargie() {
         Set<String> res = noms(
