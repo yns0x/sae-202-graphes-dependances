@@ -1,4 +1,34 @@
-# SAE 2.02 — Graphes de dépendances
+# Graphes de dépendances en Java : SAÉ 2.02
+
+> Analyse des dépendances entre classes d'un projet : import de diagrammes de classes PlantUML,
+> représentation en graphe orienté (liste et matrice d'adjacence), calcul des classes impactées
+> par une modification, puis export PlantUML.
+
+SAÉ 2.02 (Qualité de développement, POO, Mathématiques) · BUT Informatique, semestre 2 · Groupe 107 · Printemps 2026
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
+![PlantUML](https://img.shields.io/badge/PlantUML-4B8BBE?style=flat)
+
+## En bref
+
+- **Structures de données** : graphe orienté étiqueté implémenté deux fois (`ListeAdjacence`,
+  `MatriceAdjacence`) derrière une interface commune, puis un `Graphe` à relations entrantes et
+  sortantes.
+- **Algorithmes** : `dependantsDirects` et `dependantsElargis` (remontée de la chaîne de
+  contenance jusqu'au paquetage) pour mesurer l'impact d'un changement.
+- **Entrées / sorties** : `ImporteurPlantUml` (avec `ParseException`) et `ExportPlantUml`.
+- **Tests** : 48 tests JUnit, tous au vert, dont les suites abstraites fournies par l'enseignant
+  (`AbstractIGrapheTest`, `AbstractAlgorithmesGrapheTest`).
+
+## Lancer les tests
+
+```bash
+javac -d out -cp "lib/*" $(find graphes -name '*.java')
+java -jar lib/junit-platform-console-standalone-1.10.2.jar -cp "out:lib/*" --scan-classpath
+```
+
+Ou ouvrir le projet dans IntelliJ IDEA (modules `.iml` fournis) et lancer les tests.
 
 ## Membres du groupe
 
